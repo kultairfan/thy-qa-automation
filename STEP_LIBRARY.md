@@ -66,3 +66,7 @@ Test site: https://blazedemo.com
 
 - `Then the destination list should contain {string}`
 - `Then the default selected destination should be {string}`
+
+## Added by Step Builder (THY-59)
+
+- `Then no booking should be created`
