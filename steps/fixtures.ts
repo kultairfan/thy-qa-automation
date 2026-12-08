@@ -6,6 +6,7 @@ import { FlightResultsPage } from '../pages/FlightResultsPage';
 import { CommonPage } from '../pages/CommonPage';
 import { VacationPage } from '../pages/VacationPage';
 import { HeaderPage } from '../pages/HeaderPage';
+import { PaymentPage } from '../pages/PaymentPage';
 
 type Fixtures = {
   homePage: HomePage;
@@ -18,6 +19,7 @@ type Fixtures = {
   commonPage: CommonPage;
   vacationPage: VacationPage;
   headerPage: HeaderPage;
+  paymentPage: PaymentPage;
 };
 
 export const test = base.extend<Fixtures>({
@@ -31,6 +33,7 @@ export const test = base.extend<Fixtures>({
   commonPage: async ({ page }, use) => use(new CommonPage(page)),
   vacationPage: async ({ page }, use) => use(new VacationPage(page)),
   headerPage: async ({ page }, use) => use(new HeaderPage(page)),
+  paymentPage: async ({ page }, use) => use(new PaymentPage(page)),
 });
 
 export const { Given, When, Then } = createBdd(test);
